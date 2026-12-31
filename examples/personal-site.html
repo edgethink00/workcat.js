@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>June's corner</title>
+<style>
+body { margin: 0; font: 16px/1.5 Verdana, sans-serif; color: #1d2b3a; background: #bcd6c8; }
+.wrap { max-width: 860px; margin: 24px auto; padding: 0 12px; display: grid; grid-template-columns: 200px 1fr; gap: 12px; }
+header, aside, main { background: #fffdf5; border: 2px solid #1d2b3a; padding: 14px; }
+header { grid-column: 1 / -1; }
+h1, h2 { margin: 0 0 8px; }
+ul { padding-left: 1.2em; }
+form { display: grid; gap: 8px; }
+input, textarea, button { font: inherit; padding: 6px; }
+footer { position: fixed; inset: auto 0 0 0; display: flex; gap: 14px; padding: 10px; background: #1d2b3a; }
+footer a, footer button { color: #fff; }
+footer button { background: none; border: 1px solid #fff; cursor: pointer; }
+@media (max-width: 640px) { .wrap { grid-template-columns: 1fr; margin-bottom: 70px; } }
+</style></head>
+<body>
+<div class="wrap">
+<header><h1>June's corner</h1>Tea, tapes and a cat.</header>
+<aside><h2>Pages</h2><ul><li><a href="blank.html">Blank page</a></li><li><a href="long-article.html">Garden diary</a></li></ul></aside>
+<main>
+<h2>Latest</h2><p>I moved the record shelf again. It is better by the window.</p><p>New tape in the trade list this week.</p>
+<h2>Guestbook</h2>
+<form onsubmit="return false"><label>Name <input name="name"></label><label>Message<br><textarea name="message" rows="4" cols="30"></textarea></label><button>Sign</button></form>
+</main>
+</div>
+<footer><a href="#top">Top</a><button type="button" data-workcat-toggle>Cat on / off</button></footer>
+<script src="../workcat.js" data-fur="#33332f" data-marking="solid" data-eyes="amber" data-extra="bell" data-size="96"></script>
+</body>
+</html>
