@@ -15,11 +15,21 @@ A pixel cat for your website. It walks, sits and naps along the bottom of the pa
 <script src="workcat.js"></script>
 ```
 
-It is one file (8 KB gzipped) with no dependencies, and it makes no network requests of its own. It works wherever you can upload a file and edit your HTML.
+It is one file (8 KB gzipped) with no dependencies, and it makes no network requests of its own. It works wherever you can add a script tag to your HTML.
+
+### Without uploading a file
+
+Paste this line instead:
+
+```html
+<script src="https://cdn.jsdelivr.net/gh/edgethink00/workcat.js@1.0.0/workcat.js"></script>
+```
+
+This loads the file from [jsDelivr](https://www.jsdelivr.com/), a free public CDN, so your visitors' browsers connect to jsDelivr and it can see their IP addresses. If you'd rather not have that, upload the file yourself as above. The line is fixed to version 1.0.0, so the cat won't change until you change the number.
 
 ## Options
 
-Add any of these to the script tag:
+Add any of these to either script tag:
 
 | Attribute | Values | Default |
 |---|---|---|
@@ -53,7 +63,7 @@ To give visitors a switch of their own, add this attribute to any button:
 
 From your own scripts: `Workcat.show()`, `Workcat.hide()`, `Workcat.toggle()`, and `Workcat.set({ fur: "#a3a199", marking: "tuxedo" })`.
 
-If your site has a Content Security Policy, allowing the script file itself is enough. The cat adds no `<style>` tags.
+If your site has a Content Security Policy, allowing the script file itself is enough. For the jsDelivr line, that means adding `https://cdn.jsdelivr.net` to `script-src`. The cat adds no `<style>` tags.
 
 ## Examples
 
